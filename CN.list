@@ -26,6 +26,8 @@ DOMAIN-SUFFIX,secure.dhgate.com
 DOMAIN-SUFFIX,myseller.dhgate.com
 DOMAIN-SUFFIX,passport.dhgate.com
 DOMAIN-SUFFIX,login.dhgate.com
+# 敦煌网：买家前台 www/m/dhresource 由 US.list 优先走美国；其余 dhgate.com 子域（含 dhfinet 财务后台等）统一兜底直连
+DOMAIN-SUFFIX,dhgate.com
 DOMAIN-SUFFIX,paypal.com
 DOMAIN-SUFFIX,paypal.cn
 DOMAIN-SUFFIX,zhoujian.fun
