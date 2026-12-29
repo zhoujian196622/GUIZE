@@ -5,7 +5,6 @@ DOMAIN-KEYWORD,v2rayssr
 DOMAIN-KEYWORD,linktr
 DOMAIN-KEYWORD,whatsapp
 DOMAIN-KEYWORD,vumstar
-DOMAIN-KEYWORD,dhgate
 
 
 # 域名后缀匹配
@@ -15,6 +14,7 @@ DOMAIN-SUFFIX,linktr.ee
 DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,vumstar.com
-DOMAIN-SUFFIX,dhgate.com
+# 敦煌网买家前台走美国；卖家后台 seller/secure 由 CN.list 走直连
+DOMAIN-SUFFIX,www.dhgate.com
+DOMAIN-SUFFIX,m.dhgate.com
 DOMAIN-SUFFIX,dhresource.com
-
