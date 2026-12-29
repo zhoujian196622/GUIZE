@@ -7,7 +7,7 @@ DOMAIN-KEYWORD,cloudflare
 DOMAIN-KEYWORD,nvidia
 DOMAIN-KEYWORD,synology
 DOMAIN-KEYWORD,synologydownload
-DOMAIN-KEYWORD,dhgate
+#DOMAIN-KEYWORD,dhgate
 DOMAIN-KEYWORD,paypal
 DOMAIN-KEYWORD,zhoujian
 DOMAIN-KEYWORD,bing
@@ -21,7 +21,11 @@ DOMAIN-SUFFIX,nvidia.com
 DOMAIN-SUFFIX,synology.cn
 DOMAIN-SUFFIX,synologydownload.cn
 DOMAIN-SUFFIX,synologydownload.com
-DOMAIN-SUFFIX,dhgate.com
+DOMAIN-SUFFIX,seller.dhgate.com
+DOMAIN-SUFFIX,secure.dhgate.com
+DOMAIN-SUFFIX,myseller.dhgate.com
+DOMAIN-SUFFIX,passport.dhgate.com
+DOMAIN-SUFFIX,login.dhgate.com
 DOMAIN-SUFFIX,paypal.com
 DOMAIN-SUFFIX,paypal.cn
 DOMAIN-SUFFIX,zhoujian.fun
